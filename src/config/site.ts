@@ -4,7 +4,7 @@ export const siteConfig = {
   tagline: "The unified home of the Cipher ecosystem.",
   description:
     "The Cipher House is the unifying ecosystem dashboard for Cipher Market, Blind Auction, and Cipher Lend — a premium home for confidential, on-chain finance.",
-  url: "https://thecipherhouse.app",
+  url: "https://the-cipher-house.vercel.app",
   ogImage: "/assets/og.png",
   brand: {
     primary: "#efece4",
