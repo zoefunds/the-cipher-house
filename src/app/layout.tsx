@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { siteConfig } from "@/config/site";
+import { Navbar } from "@/components/layout/navbar";
 import "./globals.css";
 
 const inter = Inter({
@@ -54,6 +55,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <body className="relative min-h-dvh antialiased bg-[var(--color-bone-200)] text-[var(--color-ink)] overflow-x-hidden">
+        <Navbar />
         {children}
       </body>
     </html>
