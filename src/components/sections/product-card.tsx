@@ -39,6 +39,7 @@ export function ProductCard({ app }: { app: EcosystemApp }) {
         }}
       />
 
+      {/* Header row */}
       <div className="relative flex items-center justify-between">
         <div className="grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-ink)] text-[var(--color-bone-100)] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]">
           <Icon className="h-5 w-5" strokeWidth={1.75} />
@@ -49,7 +50,8 @@ export function ProductCard({ app }: { app: EcosystemApp }) {
         </span>
       </div>
 
-      <div className="relative mt-7">
+      {/* Body — flex-1 pushes the footer to the bottom for perfect alignment */}
+      <div className="relative mt-7 flex-1">
         <h3 className="text-xl sm:text-2xl font-semibold tracking-tight text-[var(--color-ink)]">
           {app.name}
         </h3>
@@ -61,11 +63,12 @@ export function ProductCard({ app }: { app: EcosystemApp }) {
         </p>
       </div>
 
-      <div className="relative mt-8 flex items-center justify-between border-t border-[var(--color-bone-300)]/70 pt-5">
-        <span className="text-xs uppercase tracking-[0.22em] text-[var(--color-bone-600)]">
+      {/* Footer row — always sits at the bottom, perfectly aligned across cards */}
+      <div className="relative mt-8 flex items-center justify-between gap-4 border-t border-[var(--color-bone-300)]/70 pt-5">
+        <span className="text-xs uppercase tracking-[0.22em] text-[var(--color-bone-600)] truncate">
           cipherhouse / {app.id}
         </span>
-        <span className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--color-ink)] px-3.5 py-2 text-xs font-medium text-[var(--color-bone-100)] transition-colors group-hover:bg-[var(--color-ink-soft)]">
+        <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl bg-[var(--color-ink)] px-3.5 py-2 text-xs font-medium text-[var(--color-bone-100)] transition-colors group-hover:bg-[var(--color-ink-soft)]">
           Launch app
           <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </span>
