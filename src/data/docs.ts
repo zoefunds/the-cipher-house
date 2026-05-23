@@ -27,7 +27,7 @@ export const docs: DocSection[] = [
             "items": [
               {
                 "title": "Cipher Market",
-                "text": "A confidential onchain marketplace for trading and discovery."
+                "text": "A confidential prediction market for crypto and real world events."
               },
               {
                 "title": "Blind Auction",
@@ -131,7 +131,7 @@ export const docs: DocSection[] = [
       {
         "slug": "ecosystem-overview",
         "title": "Ecosystem Overview",
-        "description": "Three applications covering trading, auctions, and credit.",
+        "description": "Three applications covering prediction, auctions, and credit.",
         "blocks": [
           {
             "type": "heading",
@@ -139,14 +139,14 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "The ecosystem is organised around three applications that cover the most common needs in onchain finance: trading, price discovery through auctions, and credit."
+            "text": "The ecosystem is organised around three applications that cover common needs in onchain finance: predicting outcomes of events, fair price discovery through auctions, and credit."
           },
           {
             "type": "cards",
             "items": [
               {
                 "title": "Cipher Market",
-                "text": "Confidential trading and asset discovery."
+                "text": "Confidential predictions on crypto and real world events."
               },
               {
                 "title": "Blind Auction",
@@ -164,7 +164,7 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Each application is independent and fully usable on its own. Together they form a complete confidential finance stack. A user can trade on Cipher Market, win assets through Blind Auction, and put those assets to work in Cipher Lend without ever leaving the ecosystem."
+            "text": "Each application is independent and fully usable on its own. Together they form a complete confidential finance stack. A user can predict outcomes on Cipher Market, win assets through Blind Auction, and put those assets to work in Cipher Lend without ever leaving the ecosystem."
           },
           {
             "type": "steps",
@@ -225,7 +225,7 @@ export const docs: DocSection[] = [
               },
               {
                 "title": "Begin your first action",
-                "text": "Follow the guided flow inside the application to complete your first trade, bid, or deposit."
+                "text": "Follow the guided flow inside the application to make your first prediction, bid, or deposit."
               }
             ]
           },
@@ -299,7 +299,7 @@ export const docs: DocSection[] = [
       {
         "slug": "cipher-market",
         "title": "Cipher Market",
-        "description": "A confidential onchain marketplace for trading and discovery.",
+        "description": "A confidential prediction market for crypto and real world events.",
         "blocks": [
           {
             "type": "heading",
@@ -307,11 +307,11 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Cipher Market is a confidential onchain marketplace for trading and discovering assets. It gives traders the experience of a modern exchange while keeping their order flow private, so intentions cannot be observed, copied, or front run before a trade settles."
+            "text": "Cipher Market is a confidential prediction market. People trade on the outcomes of crypto and real world events by buying shares in the result they believe will happen. Your position and your identity stay private, so no one can see which side you took, how much you staked, or who you are."
           },
           {
             "type": "paragraph",
-            "text": "On most public markets, every order is broadcast openly. Anyone can watch the order book, anticipate large trades, and position against them. Cipher Market removes that disadvantage by keeping order details confidential during the window when they are most sensitive, then settling onchain so the result is fully verifiable."
+            "text": "In a public prediction market, every position is visible. Others can watch sentiment, copy informed traders, and trade against large positions. Cipher Market keeps each prediction confidential, which protects your edge while still settling every market openly and verifiably onchain once the event resolves."
           },
           {
             "type": "heading",
@@ -319,26 +319,26 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Cipher Market lets you place orders, discover prices, and complete trades without exposing your strategy. It protects the information that matters during execution while still proving, after the fact, that every trade was matched and settled correctly."
+            "text": "Cipher Market lets you express a view on whether an event will happen by buying YES or NO shares. The price of a share reflects the market's estimated probability of that outcome. When the event resolves, winning shares pay out and losing shares expire, all settled onchain."
           },
           {
             "type": "cards",
             "items": [
               {
-                "title": "Confidential orders",
-                "text": "Order size, price, and direction stay private during execution, so they cannot be exploited by observers."
+                "title": "Predict real events",
+                "text": "Trade on outcomes across both crypto events and real world events such as sports, politics, and news."
               },
               {
-                "title": "Private discovery",
-                "text": "Explore markets and assess liquidity without revealing your own interest to the rest of the market."
+                "title": "Buy YES or NO shares",
+                "text": "Take a side on a question. Buy YES if you think it will happen, or NO if you think it will not."
               },
               {
-                "title": "Fair execution",
-                "text": "Because orders are hidden while they matter, no one can front run or sandwich your trade."
+                "title": "Confidential positions",
+                "text": "Your side, your size, and your identity stay private, so no one can copy or target your prediction."
               },
               {
-                "title": "Verifiable settlement",
-                "text": "Every completed trade is settled onchain and can be independently checked by anyone."
+                "title": "Verifiable resolution",
+                "text": "When the event ends, the market resolves onchain and payouts can be checked by anyone."
               }
             ]
           },
@@ -350,20 +350,24 @@ export const docs: DocSection[] = [
             "type": "cards",
             "items": [
               {
-                "title": "Order",
-                "text": "Your instruction to buy or sell an asset at a chosen price or better. On Cipher Market the order is kept confidential until settlement."
+                "title": "Market",
+                "text": "A question about a future event with defined outcomes, for example whether an asset will be above a price by a date."
               },
               {
-                "title": "Order flow",
-                "text": "The stream of orders moving through the market. Keeping it private prevents observers from trading ahead of you."
+                "title": "Outcome shares",
+                "text": "Shares that represent a result. YES shares pay out if the event happens, NO shares pay out if it does not."
               },
               {
-                "title": "Confidentiality window",
-                "text": "The period during which your order details remain hidden. This is the window where public exposure would otherwise hurt you."
+                "title": "Price as probability",
+                "text": "The price of a YES share, between zero and one, reflects the market's estimate of how likely the outcome is."
               },
               {
-                "title": "Settlement",
-                "text": "The moment your trade is finalised and recorded onchain, where the outcome becomes verifiable."
+                "title": "Resolution",
+                "text": "The moment the real outcome is known. The market settles and winning shares are redeemed."
+              },
+              {
+                "title": "Confidential position",
+                "text": "Your holdings and identity are hidden, so your view cannot be observed or front run."
               }
             ]
           },
@@ -373,44 +377,52 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "A trade on Cipher Market moves through a clear lifecycle. You stay in control of your wallet at every step, and the protocol handles confidentiality and settlement for you."
+            "text": "Taking a position on Cipher Market follows a clear path. You stay in control of your wallet throughout, and your prediction stays private even after you place it."
           },
           {
             "type": "steps",
             "items": [
               {
                 "title": "Connect your wallet",
-                "text": "Open Cipher Market and authorise a session with your self custody wallet. Your keys never leave your control."
+                "text": "Open Cipher Market and authorise a session with your self custody wallet."
               },
               {
-                "title": "Explore the market",
-                "text": "Review available assets and assess conditions. Your browsing does not reveal your intentions to other participants."
+                "title": "Choose a market",
+                "text": "Browse markets across crypto and real world events and pick a question you have a view on."
               },
               {
-                "title": "Create a confidential order",
-                "text": "Choose what you want to trade, the amount, and your price. These details are submitted privately rather than broadcast to a public book."
+                "title": "Pick a side",
+                "text": "Decide whether the outcome will happen. Buy YES if you think it will, or NO if you think it will not."
               },
               {
-                "title": "Private matching",
-                "text": "The protocol matches compatible orders without exposing the underlying details to the wider market."
+                "title": "Buy shares confidentially",
+                "text": "Purchase outcome shares at the current price. Your side, size, and identity remain private."
               },
               {
-                "title": "Settlement onchain",
-                "text": "When a match completes, the trade settles onchain and the assets move directly between wallets."
+                "title": "Wait for resolution",
+                "text": "When the event concludes, the market resolves based on the real outcome."
               },
               {
-                "title": "Verify the result",
-                "text": "You and anyone else can confirm onchain that the trade settled correctly, even though the order was private."
+                "title": "Redeem your winnings",
+                "text": "If your side is correct, redeem your shares for the payout. Settlement is recorded onchain."
               }
             ]
           },
           {
             "type": "heading",
-            "text": "A typical trading session"
+            "text": "A typical prediction"
           },
           {
             "type": "paragraph",
-            "text": "Imagine you want to acquire a sizable position without moving the market against yourself. On a public exchange, your large order would be visible and others would buy ahead of you, pushing the price up. On Cipher Market, you submit the order confidentially. The market cannot see your size or intent, so you are not front run. Once the trade settles, the record is onchain and provable, giving you both privacy during execution and transparency after it."
+            "text": "Suppose a market asks whether a specific asset will close above a target price by the end of the month. You believe it will, so you buy YES shares at the current price, which reflects the market's probability estimate. Because Cipher Market is confidential, no one can see that you opened this position, how large it is, or that it belongs to you. If the asset closes above the target, your YES shares pay out in full. If it does not, they expire. The resolution and payout are verifiable onchain, even though your position stayed private."
+          },
+          {
+            "type": "heading",
+            "text": "Reading prices"
+          },
+          {
+            "type": "paragraph",
+            "text": "Share prices move between zero and one. A YES price near one means the market believes the event is very likely. A price near zero means it is considered unlikely. As new information arrives and people take positions, the price adjusts to reflect the updated probability. You gain when you buy a correct outcome at a price below its true likelihood."
           },
           {
             "type": "heading",
@@ -420,16 +432,16 @@ export const docs: DocSection[] = [
             "type": "cards",
             "items": [
               {
-                "title": "Active traders",
-                "text": "People who trade frequently and do not want their strategies copied or anticipated."
+                "title": "Informed forecasters",
+                "text": "People with a strong view on an event who want to act on it without revealing their edge."
               },
               {
-                "title": "Desks and funds",
-                "text": "Teams moving larger size that need to avoid market impact and information leakage."
+                "title": "Crypto and event traders",
+                "text": "Anyone who wants exposure to the outcomes of crypto moves or real world events."
               },
               {
-                "title": "Privacy minded users",
-                "text": "Anyone who believes their financial activity should not be a public broadcast."
+                "title": "Privacy minded participants",
+                "text": "People who do not want their positions or identity exposed to the rest of the market."
               }
             ]
           },
@@ -439,15 +451,15 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Cipher Market keeps sensitive order information confidential during execution and reveals only what is necessary for settlement. The goal is to protect you exactly when exposure would be harmful, without sacrificing the ability to verify outcomes."
+            "text": "Cipher Market keeps your prediction confidential while keeping the market itself transparent. The information that could be used against you stays hidden, while the outcome and settlement remain open and provable."
           },
           {
             "type": "list",
             "ordered": false,
             "items": [
-              "Stays private: your order size, price, and direction during the confidentiality window.",
-              "Becomes settled: the completed trade is recorded onchain so it can be verified.",
-              "Always provable: anyone can confirm that settlement followed the rules, even without seeing the original order."
+              "Stays private: which side you took, how much you staked, and your identity as the holder.",
+              "Stays public: the market question, the current prices, and the final resolved outcome.",
+              "Always provable: that the market resolved correctly and that payouts followed the rules."
             ]
           },
           {
@@ -458,9 +470,10 @@ export const docs: DocSection[] = [
             "type": "list",
             "ordered": false,
             "items": [
-              "Protection from front running, because your order is hidden while it is most vulnerable.",
-              "No strategy leakage, because observers cannot reconstruct your intentions from a public book.",
-              "Confidence in outcomes, because settlement is verifiable onchain."
+              "No copy trading, because your position cannot be observed and mirrored by others.",
+              "No targeting, because your size and identity are hidden from the rest of the market.",
+              "Honest probabilities, because prices reflect genuine belief rather than reactions to visible large positions.",
+              "Trustworthy payouts, because resolution and settlement are verifiable onchain."
             ]
           },
           {
@@ -950,7 +963,7 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Information that does not need to be public should stay private. Orders, bids, and positions are kept confidential while they are sensitive, and revealed only when the protocol requires it. At every stage, correctness remains provable."
+            "text": "Information that does not need to be public should stay private. Predictions, bids, and positions are kept confidential while they are sensitive, and revealed only when the protocol requires it. At every stage, correctness remains provable."
           },
           {
             "type": "cards",
