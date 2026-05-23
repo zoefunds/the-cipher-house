@@ -2,19 +2,26 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 import { Logo } from "./logo";
-import { navLinks } from "@/config/nav";
+import { navLinks, launchHref } from "@/config/nav";
 import { useScrolled } from "@/hooks/use-scrolled";
 import { cn } from "@/lib/utils";
 
+function isActive(pathname: string, href: string) {
+  if (href === "/") return pathname === "/";
+  if (href.startsWith("/#")) return false;
+  return pathname === href || pathname.startsWith(href + "/");
+}
+
 export function Navbar() {
   const scrolled = useScrolled(12);
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  // Close on Esc + lock body scroll when drawer is open
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
@@ -49,25 +56,34 @@ export function Navbar() {
 
             {/* Desktop links */}
             <ul className="hidden md:flex items-center gap-1">
-              {navLinks.map((l) => (
-                <li key={l.href}>
-                  <Link
-                    href={l.href}
-                    className="rounded-xl px-3.5 py-2 text-sm text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] hover:bg-[var(--color-bone-100)]/60 transition-colors"
-                  >
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
+              {navLinks.map((l) => {
+                const active = isActive(pathname, l.href);
+                return (
+                  <li key={l.href}>
+                    <Link
+                      href={l.href}
+                      aria-current={active ? "page" : undefined}
+                      className={cn(
+                        "rounded-xl px-3.5 py-2 text-sm transition-colors",
+                        active
+                          ? "bg-[var(--color-bone-100)]/70 text-[var(--color-ink)] font-medium"
+                          : "text-[var(--color-ink-soft)] hover:text-[var(--color-ink)] hover:bg-[var(--color-bone-100)]/60",
+                      )}
+                    >
+                      {l.label}
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
 
             {/* CTA */}
             <div className="hidden md:flex items-center gap-2">
               <Link
-                href="#ecosystem"
+                href={launchHref}
                 className="group inline-flex items-center gap-1.5 rounded-xl bg-[var(--color-ink)] px-4 py-2 text-sm font-medium text-[var(--color-bone-100)] hover:bg-[var(--color-ink-soft)] transition-colors"
               >
-                Launch ecosystem
+                Launch Apps
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </div>
@@ -96,7 +112,6 @@ export function Navbar() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
           >
-            {/* Backdrop */}
             <motion.button
               aria-label="Close menu"
               onClick={() => setOpen(false)}
@@ -106,7 +121,6 @@ export function Navbar() {
               exit={{ opacity: 0 }}
             />
 
-            {/* Panel */}
             <motion.aside
               role="dialog"
               aria-modal="true"
@@ -149,11 +163,11 @@ export function Navbar() {
 
               <div className="mt-auto pt-6">
                 <Link
-                  href="#ecosystem"
+                  href={launchHref}
                   onClick={() => setOpen(false)}
                   className="group inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[var(--color-ink)] px-5 py-3 text-sm font-medium text-[var(--color-bone-100)]"
                 >
-                  Launch ecosystem
+                  Launch Apps
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
                 <p className="mt-3 text-[11px] uppercase tracking-[0.22em] text-[var(--color-bone-600)] text-center">
