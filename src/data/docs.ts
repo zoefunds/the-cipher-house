@@ -307,59 +307,167 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Cipher Market is a confidential onchain marketplace. It lets people trade and discover assets while keeping order flow private, so strategies cannot be observed or copied before they settle."
-          },
-          {
-            "type": "heading",
-            "text": "Purpose"
+            "text": "Cipher Market is a confidential onchain marketplace for trading and discovering assets. It gives traders the experience of a modern exchange while keeping their order flow private, so intentions cannot be observed, copied, or front run before a trade settles."
           },
           {
             "type": "paragraph",
-            "text": "Public order books reveal intentions. Cipher Market keeps your orders confidential until settlement, which protects you from front running and information leakage while still proving that every trade settled correctly."
+            "text": "On most public markets, every order is broadcast openly. Anyone can watch the order book, anticipate large trades, and position against them. Cipher Market removes that disadvantage by keeping order details confidential during the window when they are most sensitive, then settling onchain so the result is fully verifiable."
           },
           {
             "type": "heading",
-            "text": "How users interact"
+            "text": "What Cipher Market does"
           },
           {
-            "type": "steps",
+            "type": "paragraph",
+            "text": "Cipher Market lets you place orders, discover prices, and complete trades without exposing your strategy. It protects the information that matters during execution while still proving, after the fact, that every trade was matched and settled correctly."
+          },
+          {
+            "type": "cards",
             "items": [
               {
-                "title": "Launch Cipher Market",
-                "text": "Open the application from the hub or from this page."
+                "title": "Confidential orders",
+                "text": "Order size, price, and direction stay private during execution, so they cannot be exploited by observers."
               },
               {
-                "title": "Connect your wallet",
-                "text": "Authorise a session with your self custody wallet."
+                "title": "Private discovery",
+                "text": "Explore markets and assess liquidity without revealing your own interest to the rest of the market."
               },
               {
-                "title": "Place an order",
-                "text": "Submit a confidential order. The details stay private until the protocol settles it."
+                "title": "Fair execution",
+                "text": "Because orders are hidden while they matter, no one can front run or sandwich your trade."
               },
               {
-                "title": "Settle and verify",
-                "text": "Receive your assets and verify the settlement onchain."
+                "title": "Verifiable settlement",
+                "text": "Every completed trade is settled onchain and can be independently checked by anyone."
               }
             ]
           },
           {
             "type": "heading",
-            "text": "Key ideas"
+            "text": "Core concepts"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Order",
+                "text": "Your instruction to buy or sell an asset at a chosen price or better. On Cipher Market the order is kept confidential until settlement."
+              },
+              {
+                "title": "Order flow",
+                "text": "The stream of orders moving through the market. Keeping it private prevents observers from trading ahead of you."
+              },
+              {
+                "title": "Confidentiality window",
+                "text": "The period during which your order details remain hidden. This is the window where public exposure would otherwise hurt you."
+              },
+              {
+                "title": "Settlement",
+                "text": "The moment your trade is finalised and recorded onchain, where the outcome becomes verifiable."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How it works"
+          },
+          {
+            "type": "paragraph",
+            "text": "A trade on Cipher Market moves through a clear lifecycle. You stay in control of your wallet at every step, and the protocol handles confidentiality and settlement for you."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Connect your wallet",
+                "text": "Open Cipher Market and authorise a session with your self custody wallet. Your keys never leave your control."
+              },
+              {
+                "title": "Explore the market",
+                "text": "Review available assets and assess conditions. Your browsing does not reveal your intentions to other participants."
+              },
+              {
+                "title": "Create a confidential order",
+                "text": "Choose what you want to trade, the amount, and your price. These details are submitted privately rather than broadcast to a public book."
+              },
+              {
+                "title": "Private matching",
+                "text": "The protocol matches compatible orders without exposing the underlying details to the wider market."
+              },
+              {
+                "title": "Settlement onchain",
+                "text": "When a match completes, the trade settles onchain and the assets move directly between wallets."
+              },
+              {
+                "title": "Verify the result",
+                "text": "You and anyone else can confirm onchain that the trade settled correctly, even though the order was private."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "A typical trading session"
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine you want to acquire a sizable position without moving the market against yourself. On a public exchange, your large order would be visible and others would buy ahead of you, pushing the price up. On Cipher Market, you submit the order confidentially. The market cannot see your size or intent, so you are not front run. Once the trade settles, the record is onchain and provable, giving you both privacy during execution and transparency after it."
+          },
+          {
+            "type": "heading",
+            "text": "Who it is for"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Active traders",
+                "text": "People who trade frequently and do not want their strategies copied or anticipated."
+              },
+              {
+                "title": "Desks and funds",
+                "text": "Teams moving larger size that need to avoid market impact and information leakage."
+              },
+              {
+                "title": "Privacy minded users",
+                "text": "Anyone who believes their financial activity should not be a public broadcast."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Privacy model"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cipher Market keeps sensitive order information confidential during execution and reveals only what is necessary for settlement. The goal is to protect you exactly when exposure would be harmful, without sacrificing the ability to verify outcomes."
           },
           {
             "type": "list",
             "ordered": false,
             "items": [
-              "Private order flow that resists front running.",
-              "Verifiable settlement that anyone can check.",
-              "A familiar trading experience with confidentiality built in."
+              "Stays private: your order size, price, and direction during the confidentiality window.",
+              "Becomes settled: the completed trade is recorded onchain so it can be verified.",
+              "Always provable: anyone can confirm that settlement followed the rules, even without seeing the original order."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Why it matters"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Protection from front running, because your order is hidden while it is most vulnerable.",
+              "No strategy leakage, because observers cannot reconstruct your intentions from a public book.",
+              "Confidence in outcomes, because settlement is verifiable onchain."
             ]
           },
           {
             "type": "callout",
             "tone": "info",
-            "text": "Cipher Market is live. You can open it directly from the ecosystem home.",
-            "title": "Try it"
+            "text": "Cipher Market is live. You can open it directly from the ecosystem home or from the launch button in the navigation.",
+            "title": "Try Cipher Market"
           }
         ]
       },
@@ -374,35 +482,126 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Blind Auction runs sealed bid auctions. Every bid stays hidden until the reveal phase, which means no participant can react to another bid and no one can front run the outcome."
-          },
-          {
-            "type": "heading",
-            "text": "Purpose"
+            "text": "Blind Auction is an application for running sealed bid auctions onchain. Every bid is kept private during the bidding phase and revealed only when bidding closes, which means no participant can see or react to another bid while it still matters."
           },
           {
             "type": "paragraph",
-            "text": "Open auctions let people see and react to each other, which distorts fair price discovery. Blind Auction keeps bids confidential during the bidding phase so the result reflects true willingness to pay."
+            "text": "In a normal open auction, bidders watch each other and adjust in real time. This turns the auction into a reaction game rather than an honest expression of value. Blind Auction removes that dynamic by keeping all bids confidential until the reveal, so the outcome reflects what each participant truly intended to pay."
+          },
+          {
+            "type": "heading",
+            "text": "What Blind Auction does"
+          },
+          {
+            "type": "paragraph",
+            "text": "Blind Auction lets a seller offer an asset and lets bidders compete fairly without revealing their bids to one another. It guarantees that bids stay sealed during the sensitive phase, then settles the result onchain so everyone can verify the winner and the price."
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Sealed bids",
+                "text": "Bids are committed privately and remain hidden from everyone, including other bidders, during the bidding phase."
+              },
+              {
+                "title": "Fair price discovery",
+                "text": "Because no one can see competing bids, each participant bids their true value rather than reacting to others."
+              },
+              {
+                "title": "No front running",
+                "text": "Hidden bids cannot be observed and beaten at the last moment, which removes sniping and manipulation."
+              },
+              {
+                "title": "Verifiable outcome",
+                "text": "The winning bid and final price are settled onchain and can be checked by anyone."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Core concepts"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Sealed bid",
+                "text": "A bid that is committed in a way that hides its value until the reveal phase."
+              },
+              {
+                "title": "Commit phase",
+                "text": "The period during which bidders submit their sealed bids. Values stay private."
+              },
+              {
+                "title": "Reveal phase",
+                "text": "The period after bidding closes during which bids are opened according to the protocol rules."
+              },
+              {
+                "title": "Settlement",
+                "text": "The final step where the winning bid is determined and recorded onchain."
+              }
+            ]
           },
           {
             "type": "heading",
             "text": "How an auction works"
           },
           {
+            "type": "paragraph",
+            "text": "An auction on Blind Auction moves through distinct phases. Each phase has a clear purpose, and confidentiality is preserved exactly when it is needed."
+          },
+          {
             "type": "steps",
             "items": [
               {
-                "title": "Commit",
-                "text": "During the bidding phase, each participant submits a sealed bid. Bids remain private."
+                "title": "Auction is created",
+                "text": "A seller defines the asset and the auction rules, including how long bidding stays open."
               },
               {
-                "title": "Reveal",
-                "text": "When bidding closes, bids are revealed according to the protocol rules."
+                "title": "Commit phase",
+                "text": "During bidding, each participant submits a sealed bid. The value is hidden from everyone, so no one can react to it."
               },
               {
-                "title": "Settle",
-                "text": "The winning bid is determined and settled onchain for everyone to verify."
+                "title": "Bidding closes",
+                "text": "When the commit phase ends, no further bids are accepted, locking in everyone's intent."
+              },
+              {
+                "title": "Reveal phase",
+                "text": "Bids are revealed according to the protocol rules so the outcome can be determined."
+              },
+              {
+                "title": "Settlement onchain",
+                "text": "The highest valid bid wins and the result settles onchain for everyone to verify."
               }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Bidding as a participant"
+          },
+          {
+            "type": "paragraph",
+            "text": "As a bidder, you decide the maximum you are willing to pay and submit it as a sealed bid. You do not need to watch the auction or react to others, because no one can see your bid and you cannot see theirs. When the auction settles, you either win at the determined price or your bid simply did not prevail. There is no advantage to waiting or sniping."
+          },
+          {
+            "type": "heading",
+            "text": "Offering an asset as a seller"
+          },
+          {
+            "type": "paragraph",
+            "text": "As a seller, you create an auction, set the rules, and let the protocol handle the rest. Because bids are sealed and the outcome is provable, you receive a fair result that reflects genuine demand rather than gamesmanship."
+          },
+          {
+            "type": "heading",
+            "text": "Privacy model"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Stays private: every bid value during the commit phase.",
+              "Becomes visible: bids are opened in the reveal phase so the winner can be determined.",
+              "Always provable: the winning bid and price are verifiable onchain."
             ]
           },
           {
@@ -413,10 +612,16 @@ export const docs: DocSection[] = [
             "type": "list",
             "ordered": false,
             "items": [
-              "No front running, because bids are hidden while they matter most.",
-              "Fair discovery, because no bid can influence another.",
-              "Verifiable results, because the outcome is proven onchain."
+              "Honest bids, because participants express true value instead of reacting to others.",
+              "No sniping, because bids are hidden while they are most sensitive.",
+              "Trustworthy results, because the outcome is settled and verifiable onchain."
             ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "text": "Blind Auction is live. You can open it directly from the ecosystem home or from the launch button in the navigation.",
+            "title": "Try Blind Auction"
           }
         ]
       },
@@ -431,53 +636,192 @@ export const docs: DocSection[] = [
           },
           {
             "type": "paragraph",
-            "text": "Cipher Lend is a private lending and borrowing application. Users can supply assets to earn yield or borrow against collateral while keeping their individual positions confidential."
-          },
-          {
-            "type": "heading",
-            "text": "Purpose"
+            "text": "Cipher Lend is a private lending and borrowing application. Suppliers deposit assets to earn yield, and borrowers lock collateral to borrow against it, all while keeping their individual positions confidential."
           },
           {
             "type": "paragraph",
-            "text": "Public lending positions expose users to targeted liquidation pressure and strategy copying. Cipher Lend keeps positions private while keeping the health of the system transparent and provable."
+            "text": "Public lending markets expose every position. Large borrowers can be targeted, liquidation levels can be tracked, and strategies can be copied. Cipher Lend keeps your position private while keeping the overall health of the system transparent and provable, so users are protected without weakening trust in the protocol."
           },
           {
             "type": "heading",
-            "text": "How users interact"
+            "text": "What Cipher Lend does"
           },
           {
-            "type": "steps",
+            "type": "paragraph",
+            "text": "Cipher Lend connects people who want to earn yield on idle assets with people who want to borrow. It manages collateral, interest, and risk according to clear rules, and it keeps each participant's position confidential while proving that the system as a whole remains solvent."
+          },
+          {
+            "type": "cards",
             "items": [
               {
-                "title": "Supply",
-                "text": "Deposit assets into a market to begin earning yield."
+                "title": "Supply to earn",
+                "text": "Deposit assets into a market and earn yield from borrowers who pay interest."
               },
               {
-                "title": "Borrow",
-                "text": "Lock collateral and borrow against it within safe limits."
+                "title": "Borrow against collateral",
+                "text": "Lock collateral and borrow assets up to a safe limit defined by the protocol."
               },
               {
-                "title": "Manage",
-                "text": "Monitor and adjust your position privately at any time."
+                "title": "Confidential positions",
+                "text": "Your balances, collateral, and borrowing stay private to protect you from targeting and copying."
               },
               {
-                "title": "Repay",
-                "text": "Repay borrowed assets and withdraw your collateral."
+                "title": "Verifiable solvency",
+                "text": "The protocol can prove it remains healthy and fully backed without exposing individual users."
               }
             ]
           },
           {
             "type": "heading",
-            "text": "Key ideas"
+            "text": "Core concepts"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Supply",
+                "text": "Assets you deposit into a market to earn yield. You can withdraw within the limits of available liquidity."
+              },
+              {
+                "title": "Collateral",
+                "text": "Assets you lock to secure a loan. Collateral protects the protocol if a borrower cannot repay."
+              },
+              {
+                "title": "Borrow limit",
+                "text": "The maximum you can borrow against your collateral, set by the protocol to keep positions safe."
+              },
+              {
+                "title": "Health of a position",
+                "text": "A measure of how safe a borrowing position is. If it falls too low, the position can be liquidated."
+              },
+              {
+                "title": "Liquidation",
+                "text": "The process that protects the protocol by closing a position that has become unsafe."
+              },
+              {
+                "title": "Interest and yield",
+                "text": "Borrowers pay interest over time, and that interest is what suppliers earn as yield."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How supplying works"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Connect your wallet",
+                "text": "Open Cipher Lend and authorise a session with your self custody wallet."
+              },
+              {
+                "title": "Choose a market",
+                "text": "Select the asset you want to supply and review its current conditions."
+              },
+              {
+                "title": "Deposit assets",
+                "text": "Supply your assets into the market. You begin earning yield from borrower interest."
+              },
+              {
+                "title": "Withdraw when ready",
+                "text": "Withdraw your supplied assets, subject to available liquidity, at any time."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "How borrowing works"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Lock collateral",
+                "text": "Deposit collateral that secures your loan and determines how much you can borrow."
+              },
+              {
+                "title": "Borrow within your limit",
+                "text": "Borrow assets up to the safe limit defined by your collateral and the protocol rules."
+              },
+              {
+                "title": "Maintain your position",
+                "text": "Keep your position healthy by managing your collateral and borrowing over time."
+              },
+              {
+                "title": "Repay and unlock",
+                "text": "Repay what you borrowed to unlock and withdraw your collateral."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Managing a position"
+          },
+          {
+            "type": "paragraph",
+            "text": "After you borrow, you are responsible for keeping your position healthy. If the value of your collateral falls relative to your borrowing, your position becomes riskier. You can add collateral or repay part of your loan to restore safety. Cipher Lend keeps your specific position confidential, so you can manage risk without revealing your levels to others who might act against you."
+          },
+          {
+            "type": "heading",
+            "text": "Liquidations"
+          },
+          {
+            "type": "paragraph",
+            "text": "If a position becomes unsafe, the protocol allows it to be liquidated to protect suppliers and the system. Cipher Lend is designed so that the rules of liquidation are clear and provable while the details of individual positions remain private. This protects users from being targeted while still guaranteeing the protocol stays solvent."
+          },
+          {
+            "type": "heading",
+            "text": "Who it is for"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Suppliers",
+                "text": "People who want to earn yield on assets they are not actively using."
+              },
+              {
+                "title": "Borrowers",
+                "text": "People who want liquidity without selling their assets, while keeping their position private."
+              },
+              {
+                "title": "Risk aware users",
+                "text": "Anyone who wants the protections of transparent solvency without exposing their personal strategy."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Privacy model"
           },
           {
             "type": "list",
             "ordered": false,
             "items": [
-              "Confidential positions that protect borrowers and suppliers.",
-              "Transparent system health that anyone can verify.",
-              "Onchain proofs that keep the protocol honest."
+              "Stays private: your individual balances, collateral, and borrowing.",
+              "Stays provable: the overall health and solvency of the protocol.",
+              "Always verifiable: that the rules for interest, limits, and liquidation were applied correctly."
             ]
+          },
+          {
+            "type": "heading",
+            "text": "Why it matters"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Protection from targeting, because your borrowing levels are not public.",
+              "Confidence for suppliers, because solvency is provable even though positions are private.",
+              "Fair and predictable rules, because interest, limits, and liquidations follow verifiable logic."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "text": "Cipher Lend is live. You can open it directly from the ecosystem home or from the launch button in the navigation.",
+            "title": "Try Cipher Lend"
           }
         ]
       }
