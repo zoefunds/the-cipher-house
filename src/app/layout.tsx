@@ -60,7 +60,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={inter.variable} data-scroll-behavior="smooth">
       <body className="relative min-h-dvh antialiased bg-[var(--color-bone-200)] text-[var(--color-ink)] overflow-x-hidden flex flex-col">
         <a
           href="#main"
